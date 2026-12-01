@@ -20,7 +20,7 @@ SHORT_BIO = (
 )
 MEDIUM_BIO = SHORT_BIO + (
     " Rotem's writing on marketing, ecommerce, branding and customer behavior has appeared in "
-    "Inc., Entrepreneur, business.com and ReferralCandy, and Rotem is a speaker at Becoming 10x, "
+    "Inc., Entrepreneur, business.com and ReferralCandy, and Rotem spoke on a panel at Becoming 10x, "
     "the annual summit by 10x Marketers, in Tel Aviv in November 2026."
 )
 LONG_BIO = MEDIUM_BIO + (
@@ -309,7 +309,7 @@ about_body = f"""<section class="page-hero">
       <p>I try to share what I've learned from building and testing: what worked, what failed, and what other founders and marketers can apply.</p>
 
       <h2>Speaking</h2>
-      <p>In November 2026 I'm speaking at <a href="https://www.becoming10x.com/" target="_blank" rel="noopener">Becoming 10x</a>, the annual summit by 10x Marketers at the Tel Aviv Cinematheque. I've also spoken at Team8 and been a guest on the Voices of Search podcast. More on the <a href="/speaking">speaking page</a>.</p>
+      <p>In November 2026 I spoke on a panel at <a href="https://www.becoming10x.com/" target="_blank" rel="noopener">Becoming 10x</a>, the annual summit by 10x Marketers at the Tel Aviv Cinematheque. I've also spoken at Team8 and been a guest on the Voices of Search podcast. More on the <a href="/speaking">speaking page</a>.</p>
 
       <h2>Questions people ask</h2>
       <div class="faq">
@@ -398,8 +398,8 @@ pages["writing.html"] = page(
 
 # ---------- Speaking ----------
 TALKS = [
-    ("Nov 26, 2026", "Upcoming · Summit", "Becoming 10x 2026",
-     "The annual summit by 10x Marketers, a morning for marketers and GTM leaders turning AI into a practical operating system. Tel Aviv Cinematheque.",
+    ("Nov 26, 2026", "Panel · Summit", "Becoming 10x 2026",
+     "A panel at the annual summit by 10x Marketers with Roni Calvo of RockingGEO, Moran Brayer of Navan and Miriam Schwab of Elementor. Tel Aviv Cinematheque.",
      "https://www.becoming10x.com/#speakers"),
     ("May 7, 2025", "Talk · Team8", "Organic growth for B2B companies",
      "A session at Team8 on why organic growth still matters for B2B companies.",
@@ -414,6 +414,14 @@ talk_html = "\n".join(
         <div><div class="kind">{esc(k)}</div><h3>{esc(t)}</h3><p>{esc(p)}</p></div>
       </a>""" for d, k, t, p, u in TALKS
 )
+PHOTOS = [
+    ("becoming-10x-2026-panel-1.jpg", "Rotem Gal speaking on the Becoming 10x 2026 panel at the Tel Aviv Cinematheque"),
+    ("becoming-10x-2026-panel-2.jpg", "Panelists at Becoming 10x 2026 sharing a laugh during the discussion"),
+    ("becoming-10x-2026-panel-3.jpg", "The Becoming 10x 2026 panel on stage at the Tel Aviv Cinematheque"),
+]
+photo_html = "\n".join(
+    f'      <img src="/images/{f}" alt="{esc(a)}" width="1400" height="933" loading="lazy">' for f, a in PHOTOS
+)
 speaking_body = f"""<section class="page-hero">
   <div class="wrap">
     <div class="eyebrow">Speaking and podcasts</div>
@@ -426,6 +434,11 @@ speaking_body = f"""<section class="page-hero">
     <div class="prose"><h2>Talks and appearances</h2></div>
     <div class="talk-list">
 {talk_html}
+    </div>
+
+    <div class="prose" style="margin-top:64px"><h2>From the stage at Becoming 10x</h2></div>
+    <div class="photos">
+{photo_html}
     </div>
 
     <div class="prose" style="margin-top:64px">
@@ -450,7 +463,8 @@ speaking_schema = [
         "@type": "Event",
         "@id": f"{SITE}/speaking#becoming-10x-2026",
         "name": "Becoming 10x 2026",
-        "description": "The annual summit by 10x Marketers.",
+        "description": "The annual summit by 10x Marketers. Rotem Gal spoke on a panel with Roni Calvo, Moran Brayer and Miriam Schwab.",
+        "image": [f"{SITE}/images/becoming-10x-2026-panel-{i}.jpg" for i in (1, 2, 3)],
         "startDate": "2026-11-26",
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -481,7 +495,7 @@ speaking_schema = [
 ]
 pages["speaking.html"] = page(
     "/speaking", "Speaking - Rotem Gal on Branding and Organic Growth",
-    "Talks and podcast appearances by Rotem Gal on branding, organic growth and building brands in an agentic world. Speaker at Becoming 10x 2026 in Tel Aviv.",
+    "Talks and podcast appearances by Rotem Gal on branding, organic growth and building brands in an agentic world. Panelist at Becoming 10x 2026 in Tel Aviv.",
     speaking_body, speaking_schema, page_type="CollectionPage", crumbs=[("/speaking", "Speaking")],
 )
 
@@ -550,7 +564,7 @@ def talks_md():
 
 > {SHORT_BIO}
 
-Rotem Gal's writing on marketing, ecommerce, branding and customer behavior has appeared in Inc., Entrepreneur, business.com and ReferralCandy. Rotem is a speaker at Becoming 10x, the annual summit by 10x Marketers, at the Tel Aviv Cinematheque on November 26, 2026.
+Rotem Gal's writing on marketing, ecommerce, branding and customer behavior has appeared in Inc., Entrepreneur, business.com and ReferralCandy. Rotem spoke on a panel at Becoming 10x, the annual summit by 10x Marketers, at the Tel Aviv Cinematheque on November 26, 2026.
 
 ## Pages
 

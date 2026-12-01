@@ -22,7 +22,7 @@ Canonical source: https://www.rotem-gal.com/about
 
 ## Biography
 
-Rotem Gal is an organic growth leader who writes and speaks about branding, organic growth, and how companies can build their brands as AI agents take on more of the work of searching, comparing, and choosing. Rotem's writing on marketing, ecommerce, branding and customer behavior has appeared in Inc., Entrepreneur, business.com and ReferralCandy, and Rotem is a speaker at Becoming 10x, the annual summit by 10x Marketers, in Tel Aviv in November 2026. Across entrepreneurial ventures and larger technology companies, Rotem's work has centred on one question: how companies become known, trusted and chosen. At ZyG, which builds an agentic operating system for ecommerce brands, Rotem leads organic growth and studies how AI assistants and agents change the way consumers discover and evaluate brands. Rotem has appeared on the Voices of Search podcast and spoken at Team8 about organic growth for B2B companies.
+Rotem Gal is an organic growth leader who writes and speaks about branding, organic growth, and how companies can build their brands as AI agents take on more of the work of searching, comparing, and choosing. Rotem's writing on marketing, ecommerce, branding and customer behavior has appeared in Inc., Entrepreneur, business.com and ReferralCandy, and Rotem spoke on a panel at Becoming 10x, the annual summit by 10x Marketers, in Tel Aviv in November 2026. Across entrepreneurial ventures and larger technology companies, Rotem's work has centred on one question: how companies become known, trusted and chosen. At ZyG, which builds an agentic operating system for ecommerce brands, Rotem leads organic growth and studies how AI assistants and agents change the way consumers discover and evaluate brands. Rotem has appeared on the Voices of Search podcast and spoken at Team8 about organic growth for B2B companies.
 
 ## Topics
 
@@ -47,7 +47,7 @@ Rotem Gal writes and speaks about three connected subjects:
 
 ## Talks and podcasts
 
-- Becoming 10x 2026 (Upcoming · Summit, Nov 26, 2026): The annual summit by 10x Marketers, a morning for marketers and GTM leaders turning AI into a practical operating system. Tel Aviv Cinematheque. https://www.becoming10x.com/#speakers
+- Becoming 10x 2026 (Panel · Summit, Nov 26, 2026): A panel at the annual summit by 10x Marketers with Roni Calvo of RockingGEO, Moran Brayer of Navan and Miriam Schwab of Elementor. Tel Aviv Cinematheque. https://www.becoming10x.com/#speakers
 - Organic growth for B2B companies (Talk · Team8, May 7, 2025): A session at Team8 on why organic growth still matters for B2B companies. https://www.linkedin.com/posts/rotemgal_spoke-at-team8-yesterday-about-why-seo-still-activity-7326237999241867264-Nn3J
 - How to Manage a Cross-Functional Team (Podcast · Voices of Search): Aligning writers, developers and marketers around one growth goal. https://www.ivoox.com/en/how-to-manage-a-cross-functional-team-audios-mp3_rf_137171899_1.html
 
@@ -83,7 +83,7 @@ One line: Rotem Gal is Director of Organic Growth at ZyG and writes about brandi
 
 Short: Rotem Gal is an organic growth leader who writes and speaks about branding, organic growth, and how companies can build their brands as AI agents take on more of the work of searching, comparing, and choosing.
 
-Medium: Rotem Gal is an organic growth leader who writes and speaks about branding, organic growth, and how companies can build their brands as AI agents take on more of the work of searching, comparing, and choosing. Rotem's writing on marketing, ecommerce, branding and customer behavior has appeared in Inc., Entrepreneur, business.com and ReferralCandy, and Rotem is a speaker at Becoming 10x, the annual summit by 10x Marketers, in Tel Aviv in November 2026.
+Medium: Rotem Gal is an organic growth leader who writes and speaks about branding, organic growth, and how companies can build their brands as AI agents take on more of the work of searching, comparing, and choosing. Rotem's writing on marketing, ecommerce, branding and customer behavior has appeared in Inc., Entrepreneur, business.com and ReferralCandy, and Rotem spoke on a panel at Becoming 10x, the annual summit by 10x Marketers, in Tel Aviv in November 2026.
 
 ## Profiles
 
