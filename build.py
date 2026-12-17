@@ -14,7 +14,7 @@ WEBSITE_ID = f"{SITE}/#website"
 HEADSHOT = "/images/rotem-gal-square.jpg"
 
 SHORT_BIO = (
-    "Rotem Gal is an organic growth leader who writes and speaks about branding, organic growth, "
+    "Rotem Gal is a branding and organic growth expert who writes and speaks about branding, organic growth, "
     "and how companies can build their brands as AI agents take on more of the work of searching, "
     "comparing, and choosing."
 )
@@ -25,8 +25,8 @@ MEDIUM_BIO = SHORT_BIO + (
 )
 LONG_BIO = MEDIUM_BIO + (
     " Across entrepreneurial ventures and larger technology companies, Rotem's work has centred "
-    "on one question: how companies become known, trusted and chosen. At ZyG, which builds an "
-    "agentic operating system for ecommerce brands, Rotem leads organic growth and studies how AI "
+    "on one question: how companies become known, trusted and chosen. As a consultant to ZyG, which builds an "
+    "agentic operating system for ecommerce brands, Rotem led organic growth and studied how AI "
     "assistants and agents change the way consumers discover and evaluate brands. Rotem has "
     "appeared on the Voices of Search podcast and spoken at Team8 about organic growth for B2B companies."
 )
@@ -53,10 +53,10 @@ PERSON = {
     "mainEntityOfPage": f"{SITE}/about",
     "description": SHORT_BIO,
     "email": "mailto:info@rotemgal.com",
-    "jobTitle": "Director of Organic Growth",
-    "worksFor": ZYG,
+    "jobTitle": "Branding & Organic Growth Expert",
     "alumniOf": [
         {"@type": "CollegeOrUniversity", "name": "Netanya Academic College", "sameAs": "https://www.wikidata.org/wiki/Q2905352"},
+        ZYG,
         AI21,
         WALKME,
     ],
@@ -66,7 +66,7 @@ PERSON = {
     "birthPlace": {"@type": "Place", "name": "Tel Aviv, Israel"},
     "gender": "Male",
     "hasOccupation": [
-        {"@type": "Occupation", "name": "Organic growth leader"},
+        {"@type": "Occupation", "name": "Branding and organic growth expert"},
         {"@type": "Occupation", "name": "Marketer"},
         {"@type": "Occupation", "name": "Writer"},
     ],
@@ -269,7 +269,7 @@ home_body = home_body.replace(
 pages = {}
 pages["index.html"] = page(
     "/", "Rotem Gal - Branding and Organic Growth in an Agentic World",
-    "Rotem Gal writes and speaks about branding, organic growth and how to build brands in an agentic world. Director of Organic Growth at ZyG, previously AI21 Labs and WalkMe.",
+    "Rotem Gal writes and speaks about branding, organic growth and how to build brands in an agentic world. Branding and organic growth expert, previously ZyG, AI21 Labs and WalkMe.",
     home_body, [], page_type="ProfilePage",
 )
 
@@ -281,8 +281,8 @@ faqs = [
      "Rotem Gal writes and speaks about branding, organic growth, and how brands get discovered, trusted and chosen when AI assistants and agents do more of the research for the buyer."),
     ("Where has Rotem Gal's writing been published?",
      "Rotem Gal's articles have been published in Inc., Entrepreneur, business.com and ReferralCandy, covering marketing, ecommerce, branding and customer behavior."),
-    ("Where does Rotem Gal work?",
-     "Rotem Gal is Director of Organic Growth at ZyG, a Tel Aviv company building an agentic operating system for ecommerce brands. Rotem previously worked at AI21 Labs and WalkMe."),
+    ("Where has Rotem Gal worked?",
+     "Rotem Gal is a branding and organic growth expert. Rotem consulted for ZyG, a Tel Aviv company building an agentic operating system for ecommerce brands, and previously worked at AI21 Labs and WalkMe."),
     ("How can I invite Rotem Gal to speak or contribute?",
      "Email info@rotemgal.com with the event, podcast or publication, the audience and the date."),
 ]
@@ -302,7 +302,7 @@ about_body = f"""<section class="page-hero">
     <div class="prose">
       <h2>How companies become known, trusted and chosen</h2>
       <p>I've spent my career between entrepreneurial ventures and larger technology companies. Working on both sides taught me how to connect the way a brand positions itself with the way it actually wins customers.</p>
-      <p>I led organic growth at WalkMe and AI21 Labs. Today I run organic growth at <a href="https://www.zyg.com/" target="_blank" rel="noopener">ZyG</a>, a Tel Aviv company building an agentic operating system for ecommerce brands. That puts me close to the question I care about most: what does it take to build a brand when AI agents do more of the discovering, comparing and recommending?</p>
+      <p>I led organic growth at WalkMe and AI21 Labs, and consulted for <a href="https://www.zyg.com/" target="_blank" rel="noopener">ZyG</a>, a Tel Aviv company building an agentic operating system for ecommerce brands. That work put me close to the question I care about most: what does it take to build a brand when AI agents do more of the discovering, comparing and recommending?</p>
 
       <h2>What I write about</h2>
       <p>Branding, organic growth and building brands in an agentic world. My articles have appeared in <a href="https://www.inc.com/author/rotem-gal" target="_blank" rel="noopener">Inc.</a>, <a href="https://www.entrepreneur.com/author/rotem-gal" target="_blank" rel="noopener">Entrepreneur</a>, <a href="https://www.business.com/articles/questions-before-connecting-audience-on-social-media/" target="_blank" rel="noopener">business.com</a> and <a href="https://www.referralcandy.com/author/rotemg" target="_blank" rel="noopener">ReferralCandy</a>, covering marketing, ecommerce, branding and customer behavior. The full list is on the <a href="/writing">writing page</a>.</p>
@@ -322,12 +322,11 @@ about_body = f"""<section class="page-hero">
       <h2>At a glance</h2>
       <dl>
         <dt>Name</dt><dd>Rotem Gal</dd>
-        <dt>Occupation</dt><dd>Organic growth leader</dd>
+        <dt>Occupation</dt><dd>Branding &amp; Organic Growth Expert</dd>
         <dt>Born</dt><dd>1984, Tel Aviv</dd>
         <dt>Nationality</dt><dd>Israeli</dd>
         <dt>Based in</dt><dd>Tel Aviv, Israel</dd>
-        <dt>Role</dt><dd>Director of Organic Growth, <a href="https://www.zyg.com/" target="_blank" rel="noopener">ZyG</a></dd>
-        <dt>Previously</dt><dd>AI21 Labs, WalkMe</dd>
+        <dt>Previously</dt><dd><a href="https://www.zyg.com/" target="_blank" rel="noopener">ZyG</a> (consultant), AI21 Labs, WalkMe</dd>
         <dt>Education</dt><dd>Netanya Academic College</dd>
         <dt>Topics</dt><dd>Branding, organic growth, agentic commerce</dd>
         <dt>Published in</dt><dd>Inc., Entrepreneur, business.com, ReferralCandy</dd>
@@ -346,7 +345,7 @@ faq_schema = {
     ],
 }
 pages["about.html"] = page(
-    "/about", "About Rotem Gal - Director of Organic Growth at ZyG",
+    "/about", "About Rotem Gal - Branding & Organic Growth Expert",
     SHORT_BIO, about_body, [faq_schema], page_type="ProfilePage", crumbs=[("/about", "About")],
 )
 
@@ -537,12 +536,11 @@ AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-User"
 
 # ---------- llms.txt, llms-full.txt, agents.md ----------
 FACTS_MD = f"""- Name: Rotem Gal (Hebrew: רותם גל)
-- Occupation: organic growth leader
+- Occupation: branding and organic growth expert
 - Born: 1984, Tel Aviv, Israel
 - Nationality: Israeli
 - Based in: Tel Aviv, Israel
-- Current role: Director of Organic Growth at ZyG (https://www.zyg.com/), a Tel Aviv company building an agentic operating system for ecommerce brands
-- Previously: AI21 Labs, WalkMe
+- Previously: consultant to ZyG (https://www.zyg.com/), a Tel Aviv company building an agentic operating system for ecommerce brands; AI21 Labs; WalkMe
 - Education: Netanya Academic College
 - Topics: branding, organic growth, building brands in an agentic world
 - Published in: Inc., Entrepreneur, business.com, ReferralCandy
@@ -619,7 +617,7 @@ Rotem Gal writes and speaks about three connected subjects:
 
 ## Official bios
 
-One line: Rotem Gal is Director of Organic Growth at ZyG and writes about branding, organic growth and building brands in an agentic world.
+One line: Rotem Gal is a branding and organic growth expert who writes about branding, organic growth and building brands in an agentic world.
 
 Short: {SHORT_BIO}
 
@@ -631,7 +629,7 @@ Medium: {MEDIUM_BIO}
 
 ## Disambiguation
 
-Rotem Gal of rotem-gal.com is the organic growth leader and writer described above, Director of Organic Growth at ZyG. Not to be confused with other people named Rotem Gal or Gal Rotem, or with Arnon Rotem-Gal-Oz.
+Rotem Gal of rotem-gal.com is the branding and organic growth expert and writer described above. Not to be confused with other people named Rotem Gal or Gal Rotem, or with Arnon Rotem-Gal-Oz.
 """)
 
 (ROOT / "agents.md").write_text(f"""# agents.md - rotem-gal.com
